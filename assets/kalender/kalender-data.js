@@ -12,8 +12,8 @@ window.SPT_KALENDER_DATA = [
         title: 'Adventsfastekalendern 2026',
         short: 'Adventskalendern',
         author: 'Niklas Adell',
-        // Sida där hela kalendern kan laddas ner som PDF. Byt till rätt sida när den finns.
-        pdfUrl: 'https://pastoraltidskrift.se/',
+        // Hela kalendern som PDF.
+        pdfUrl: 'https://pastoraltidskrift.se/content/files/2026/11/Adventsfastekalendern-2026.pdf',
         intro: [
             'Till det vanliga normala kristenlivet hör att dagligen be och läsa Bibeln, att söndagligen fira högmässa, att varje dag göra gott mot sina medmänniskor och att i smått som stort ta sitt ansvar att bruka och bevara de gåvor Gud ger oss.',
             'Under tiderna inför jul (advent) och påsk (fastan) kan man, säger beprövad kristen erfarenhet och kyrklig tradition, till det lägga annat, stort eller litet, som kan vara till nytta för det andliga livets tillväxt. Under advent vill det hjälpa oss att begrunda och ta till oss vår Herre Jesus Kristus människoblivande, att han, som ägde Guds gestalt, inte vakade över sin jämlikhet med Gud utan avstod från allt och antog en tjänares gestalt då han blev som en av oss (Filipperbrevet 2:6–7).'

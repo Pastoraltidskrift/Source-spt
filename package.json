@@ -2,7 +2,7 @@
     "name": "source-spt",
     "description": "A Source-based Ghost theme for Svensk Pastoraltidskrift",
     "demo": "https://source.ghost.io",
-    "version": "1.7.6-kalender",
+    "version": "1.7.6-kalender.2",
     "engines": {
         "ghost": ">=5.0.0",
         "node": ">=22.12.0"
